@@ -18,7 +18,7 @@ If you have an idea — I can **turn it into a working AI product**.
 
 ###  Let’s Work Together
 
-If you’re looking for a **reliable ML Engineer** for your next project:
+If you’re looking for a **reliable AI Engineer** for your next project:
 
 **LinkedIn:** [www.linkedin.com/in/hazamliaqat](https://www.linkedin.com/in/hazamliaqat)
 
